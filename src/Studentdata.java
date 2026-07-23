@@ -14,5 +14,4 @@ public class Studentdata {
         System.out.println("Department: "+dept);
 
     }
-
 }
