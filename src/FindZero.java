@@ -12,8 +12,7 @@ public class FindZero {
         {
             System.out.println("The given number is Positive");
         }
-       else
-        {
+       else {
             System.out.println("The given number is Zero");
         }
     }
